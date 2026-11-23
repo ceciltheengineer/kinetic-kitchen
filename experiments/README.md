@@ -18,4 +18,4 @@ Live sources: Google Sheet "Parts_Tested" (raw data and formulas), Google Doc "K
 - 10 of 13 failures: part reached the right box but did not fit. Bigger boxes would give an estimated 98.8%.
 - Slowest route 7.63 s (target ≤ 8 s). Belt 96.4 mm/s (slowed on purpose to reduce slip).
 - Load cells ±2.75 g (target ≤ 5 g). Box 2 needs recalibration (gain 1.081).
-- Conveyor carried 1 kg. Arms: 250 g on arms 2 and 3, arm 1 fails at 250 g.
+- Conveyor carried 1 kg. Arms: all 3 pass 250 g and all 3 fail at 260 g.

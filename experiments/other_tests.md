@@ -12,11 +12,11 @@ Source: "Parts_Tested" Google Sheet, Other Tests tab.
 
 | Arm | Box | Passes | Fails at |
 | :--- | :--- | :--- | :--- |
-| 1 | 2 | below 250 g | 250 g |
+| 1 | 2 | 250 g | 260 g |
 | 2 | 3 | 250 g | 260 g |
 | 3 | 4 | 250 g | 260 g |
 
-Below the failure load the arm was pushed back a little, but the part still went into the box. Target was ≥ 250 g: met by 2 of 3 arms.
+Below the failure load the arm was pushed back a little, but the part still went into the box. Target was ≥ 250 g: met by all 3 arms. All 3 arms failed at 260 g.
 
 ## Test 3: Load cell margin of error (successful runs only)
 

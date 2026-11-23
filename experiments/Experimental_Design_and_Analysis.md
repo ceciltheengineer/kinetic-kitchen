@@ -209,7 +209,7 @@ The step rate was lowered on purpose to reduce belt slip, cutting speed by 26.6%
 
 - Load cells: 1 kg rated. A part over 1 kg needs a 2 kg or 5 kg cell.
 - Conveyor: carried 1 kg the full length. Only load tried, so the real limit is higher.
-- Arms (assumed arm 1 = box 2, arm 2 = box 3, arm 3 = box 4): arm 1 fails at 250 g; arms 2 and 3 pass 250 g and fail at 260 g. Below the failure load the arm is pushed back a little but the part still goes in. Two of three arms meet the 250 g target.
+- Arms (assumed arm 1 = box 2, arm 2 = box 3, arm 3 = box 4): all three arms pass 250 g and all three fail at 260 g. Below the failure load the arm is pushed back a little but the part still goes in. All three arms meet the 250 g target.
 
 ## 9. Can the 98% Target Be Reached?
 
@@ -253,4 +253,4 @@ With large enough boxes the estimated rate is 98.8%, but the lower bound is 97.0
 2. Recalibrate the box 2 load cell.
 3. Add a fixed stop or smoother arm face for small cubes like part 12.
 4. Run at least 149 more runs with the new boxes to confirm 98%.
-5. Add a tip stop so arm 1 holds 250 g.
+5. Add a tip stop to give the arms more margin above 250 g.

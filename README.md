@@ -5,7 +5,21 @@ printers sends each finished part to its own box, and load cells show which boxe
 are taken. Built in the FrED Factory Lab, Tecnológico de Monterrey, Fall 2026,
 for Expo Ingenierías (December 1, 2026).
 
-![The prototype during testing](figures/testing_setup.jpg)
+**Video:** [Kinetic Kitchen on YouTube](https://youtu.be/95Vdoq3Yxf8)
+
+![Kinetic Kitchen sorting a part](figures/KKgifcompressed.gif)
+
+## Final Expo documents
+
+| Document | What it is |
+| :--- | :--- |
+| [Project Report](final/KineticKitchen_Report.pdf) | Final technical report |
+| [Experimental Design and Analysis](final/Experimental_Design_and_Analysis.pdf) | How the prototype was tested and what the data shows |
+| [Poster](figures/Kinetic%20Kitchen%20poster.pdf) | Expo poster ([PNG](figures/Kinetic%20Kitchen%20poster.png)) |
+| [Experimentation Data](final/Experimentation_Data.xlsx) | Workbook with every routing run, per-route tabs, summary statistics and other tests |
+| [Fabricated Parts](final/Fabricated_Parts.xlsx) | The printed test parts: shape, height, color and lab scale weight |
+| [Minitab Report](final/Minitab_Report.pdf) | Statistical test output and charts |
+| [Video](https://youtu.be/95Vdoq3Yxf8) | Project video |
 
 ## Results
 
@@ -18,7 +32,7 @@ The prototype was tested on November 18 and 19, 2026, with 24 printed parts and
 | Slowest route | ≤ 8 s | 7.63 s (average 4.0 s) |
 | Load cell error against a lab scale | ≤ 5 g | ±2.75 g |
 | Box shown as taken after a part lands | Every run | Correct on all 52 recorded runs |
-| Heaviest part an arm can push | ≥ 250 g | 250 g on 2 of 3 arms |
+| Heaviest part an arm can push | ≥ 250 g | 250 g on all 3 arms (all fail at 260 g) |
 | Load the belt can carry | Not set | 1 kg, the only load tried |
 
 With boxes large enough for every part, the estimated success rate is 98.8%.

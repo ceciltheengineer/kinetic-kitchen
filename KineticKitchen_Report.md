@@ -432,7 +432,7 @@ Testing ran on November 17 to 19, 2026. The full experimental design, procedure,
 | Weight error against a lab scale | ≤ 5 g | Margin ±2.75 g, largest error 3.26 g (68 readings) | Yes |
 | Belt speed | 150 mm/s | 96.4 mm/s (12.45 s per lap). Was 131.3 mm/s before slowing. | Lowered on purpose to reduce belt slip |
 | Belt drift after 30 minutes | None visible | Not tested | |
-| Heaviest part the arm can push | ≥ 250 g | Arms: 250 g (fail at 260 g) | Yes |
+| Heaviest part the arm can push | ≥ 250 g | All 3 arms pass 250 g. Arm 1 (box 2) fails at 260 g. Arms 2 and 3 (boxes 3 and 4) fail at 270 g. | Yes, all 3 arms |
 | Heaviest load the belt can carry | Not set | Carried 1 kg the full length (only load tried) | Limit not reached |
 
 | Group | Runs | Success rate | 95% lower bound |
@@ -498,7 +498,7 @@ With larger boxes the estimated success rate is above 98%, but the data does not
 1. **The routing works.** Only 3 of 252 parts went wrong on the belt or arm. The reversible belt reaches five boxes with three servos, as designed.
 2. **The 98% target was not met as tested.** The prototype delivered 94.8% of parts. That is 3.2 points below the target.
 3. **Box size is the main problem.** 10 of the 13 failures were parts that reached the right box and did not fit in it. With large enough boxes the estimated rate is 98.8%, but more runs are needed to confirm it.
-4. **Load limits.** The belt carried 1 kg with no trouble. All arms handle 260 g, 250 g target is met by all three arms. A tip stop (A2) should fix arm 1.
+4. **Load limits.** The belt carried 1 kg with no trouble. All three arms pushed 250 g, so the 250 g target is met. Arm 1 failed at 260 g and arms 2 and 3 at 270 g. A tip stop (A2) would add margin above the target.
 5. **Route time meets the target.** Every run finished under 8 s, even with the belt slowed on purpose to 96.4 mm/s (from the 150 mm/s design speed) to reduce slip.
 6. **The load cells meet the 5 g target** with a ±2.75 g margin, and box status was correct on every recorded run. Box 2 needs its calibration factor redone.
 7. **The mechanical fixes held.** Flat roller flanges and 5 mm larger middle rollers kept the belt tracking and tensioned through all 252 runs.
@@ -512,7 +512,7 @@ Each improvement below comes from a weakness found in this report. They are orde
 | # | Upgrade | Why | How | Done when |
 | :--- | :--- | :--- | :--- | :--- |
 | A1 | Side guides on the belt | Round parts roll off the open edge (14.5). A part that falls off counts as a failed route. | Printed or MDF strips along the open edge, with gaps only at boxes 2, 3, and 4. | No part leaves the belt except into a box. |
-| A2 | Stop at the arm tip | The SG90 is at its limit with a 250 g part (7.1). Arm 1 failed at 250 g in the load test, and part 12 got stuck on the arm twice (14.3). | A fixed post where the arm tip rests at 65°, so the belt's push goes into the frame and not the servo. | The arm holds a 250 g part without moving back. |
+| A2 | Stop at the arm tip | The SG90 is at its limit with a 250 g part (7.1). All three arms passed 250 g, but arm 1 failed at 260 g and arms 2 and 3 at 270 g, so the margin is small. Part 12 got stuck on the arm twice (14.3). | A fixed post where the arm tip rests at 65°, so the belt's push goes into the frame and not the servo. | The arm holds a 250 g part without moving back. |
 | A3 | Larger box openings or an angled entry | 10 of 13 failures were parts hanging out of the box (14.3). | Widen the box opening or add a ramp so parts like part 3 drop fully inside. | Part 3 lands fully inside every box in 10 runs each. |
 | A4 | Recalibrate the box 2 load cell | Box 2 reads about 8% high (14.4). | Redo the HX711 scale factor with a known mass. | Gain within 2% of 1.000. |
 | A5 | Belt speed and slip | The step rate was lowered to stop the belt slipping, so the belt runs at 96.4 mm/s, not 150 mm/s (7.2). | Raise belt tension or add grip to the drive roller, then raise the step rate again. | Belt reaches 150 mm/s with no visible slip over 30 minutes. |
